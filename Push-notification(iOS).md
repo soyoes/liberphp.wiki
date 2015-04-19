@@ -1,9 +1,8 @@
 
-# Ready for AWS SNS
+###  Ready for AWS SNS
 
 
-# AWS SNS Config
+### AWS SNS Config
 
 
-# Callback function
-
+### Callback function

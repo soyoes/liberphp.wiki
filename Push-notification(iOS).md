@@ -15,6 +15,7 @@ https://developer.apple.com/
 8. Confirm--->Display the enable services include Push notification in the Devolopment/Distribution Provisioning Profile
 
 * XCode 設定
+
 1. Top menu-->Xcode-->Preferences-->Add an Apple ID-->View Details
 2. Click the refresh icon
 3. Please select the 7. step to distribute.

@@ -12,6 +12,12 @@ https://developer.apple.com/
 5. Download the Certificates
 6. Provisioning Profile-->Development（Please select created AppID）
 7. Provisioning Profile-->Distribution(Please select created AppID)
+8. Confirm--->Display the enable services include Push notification in the Devolopment/Distribution Provisioning Profile
+
+* XCode 設定
+1. Top menu-->Xcode-->Preferences-->Add an Apple ID-->View Details
+2. Click the refresh icon
+3. Please select the 7. step to distribute.
 
 * AWS SNS发信用证明书做成（.p12）
 
@@ -19,6 +25,7 @@ https://developer.apple.com/
 2. File-->Export-->*.p12文件做成并输入证书使用密码（备用）
 3. MAC的Key chain选择第5步下载的Production证书
 4. File-->Export-->*.p12文件做成并输入证书使用密码（备用）
+
 ### AWS SNS Config
 
 1. AWS Console-->Mobile Services-->SNS

@@ -4,6 +4,7 @@
 * 开发者账号追加Push notification Service
 
 https://developer.apple.com/
+
 1. Member Center-->Certificates, Identifiers & Profiles-->Identifiers
 2. App IDs-->Edit
 3. Push Notifications-->Enabled

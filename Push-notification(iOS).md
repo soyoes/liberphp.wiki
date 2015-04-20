@@ -2,20 +2,37 @@
 ###  Ready for AWS SNS
 
 * 开发者账号追加Push notification Service
-https://developer.apple.com/
 
-1. Member Center--Certificates, Identifiers & Profiles--Identifiers
-2. App IDs--Edit
-3. Push Notifications--Enabled
-4. Create an additional certificate  for Devolopment SSL Certificate,Production SSL Certificate
+https://developer.apple.com/
+1. Member Center-->Certificates, Identifiers & Profiles-->Identifiers
+2. App IDs-->Edit
+3. Push Notifications-->Enabled
+4. Create an additional certificate for Devolopment SSL Certificate,Production SSL Certificate
 5. Download the Certificates
+6. Provisioning Profile-->Development（Please select created AppID）
+7. Provisioning Profile-->Distribution(Please select created AppID)
 
 * AWS SNS发信用证明书做成（.p12）
 
-1. MAC的Key chain选择下载证书
-2. File--output--*.p12文件做成（备用）
-
+1. MAC的Key chain选择第5步下载的Devolopment证书
+2. File-->Export-->*.p12文件做成并输入证书使用密码（备用）
+3. MAC的Key chain选择第5步下载的Production证书
+4. File-->Export-->*.p12文件做成并输入证书使用密码（备用）
 ### AWS SNS Config
 
+1. AWS Console-->Mobile Services-->SNS
+2. Applications-->Create platform application(Devolopment)
+3. Input an application name,select Push notification platform,select APNS_SANDBOX
+4. Choose the Devolopment .p12 file and enter the password
+5. Remind the Application ARN like as "arn:aws:sns:ap-northeast-1:xxxxxxxxx:app/APNS_SANDBOX/yyyyyy"
+6. Create platform application(Production)
+7. Input an application name,select Push notification platform,select APNS
+8. Choose the Production .p12 file and enter the password
+9. Remind the Application ARN like as "arn:aws:sns:ap-northeast-1:xxxxxxxxx:app/APNS/yyyyyy"
 
 ### Callback function
+
+### PHP SDK
+
+[参考URL](http://docs.aws.amazon.com/zh_cn/sns/latest/dg/mobile-push-api.html)
+

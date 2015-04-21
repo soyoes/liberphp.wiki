@@ -66,6 +66,16 @@ didFailToRegisterForRemoteNotificationsWithError
 didReceiveRemoteNotification
 
 
-### PHP SDK
+### PHP SDK API
 
 [参考URL](http://docs.aws.amazon.com/zh_cn/sns/latest/dg/mobile-push-api.html)
+
+### Push 流程
+
+1. 客户端安装应用并注册用户
+2. didRegisterForRemoteNotificationsWithDeviceToken 负责注册客户端的deviceToken发送请求保存相关信息到DB
+
+   推送时需要deviceToken和AWSToken，所以server端保存相关信息是要调用createAwsEndpointarn。
+
+3. didFinishLaunchingWithOptions 负责弹出是否接受push通知请求 并把接受和不接受的flag保存到DB
+4. 

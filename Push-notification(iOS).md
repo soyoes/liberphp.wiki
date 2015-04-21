@@ -9,11 +9,14 @@ https://developer.apple.com/
 2. App IDs-->Edit
 3. Push Notifications-->Enabled
 4. Create an additional certificate for Devolopment SSL Certificate,Production SSL Certificate
+![Capture 1](https://cloud.githubusercontent.com/assets/5706609/7243642/4855caf8-e802-11e4-9f29-2ab630474a70.png)
 5. Download the Certificates
 6. Provisioning Profile-->Development（Please select created AppID）
 7. Provisioning Profile-->Distribution(Please select created AppID)
 8. Confirm--->Display the enable services include Push notification in the Devolopment/Distribution Provisioning Profile
+![Capture 2](https://cloud.githubusercontent.com/assets/5706609/7243681/ba19b096-e802-11e4-9890-674d34eec982.png)
 
+![Capture 3](https://cloud.githubusercontent.com/assets/5706609/7243686/c275405c-e802-11e4-9e41-8c405bff25cc.png)
 * XCode 設定
 
 1. Top menu-->Xcode-->Preferences-->Add an Apple ID-->View Details

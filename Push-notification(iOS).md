@@ -3,7 +3,7 @@
 
 * 开发者账号追加Push notification Service
 
-https://developer.apple.com/
+[参考URL](https://developer.apple.com/library/ios/documentation/IDEs/Conceptual/AppDistributionGuide/ConfiguringPushNotifications/ConfiguringPushNotifications.html#//apple_ref/doc/uid/TP40012582-CH32-SW1)
 
 1. Member Center-->Certificates, Identifiers & Profiles-->Identifiers
 2. App IDs-->Edit
@@ -15,7 +15,6 @@ https://developer.apple.com/
 7. Provisioning Profile-->Distribution(Please select created AppID)
 8. Confirm--->Display the enable services include Push notification in the Devolopment/Distribution Provisioning Profile
 ![Capture 2](https://cloud.githubusercontent.com/assets/5706609/7243681/ba19b096-e802-11e4-9890-674d34eec982.png)
-
 ![Capture 3](https://cloud.githubusercontent.com/assets/5706609/7243686/c275405c-e802-11e4-9e41-8c405bff25cc.png)
 * XCode 設定
 

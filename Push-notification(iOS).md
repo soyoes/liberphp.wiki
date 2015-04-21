@@ -43,9 +43,29 @@
 8. Choose the Production .p12 file and enter the password
 9. Remind the Application ARN like as "arn:aws:sns:ap-northeast-1:xxxxxxxxx:app/APNS/yyyyyy"
 
-### Callback function
+### Callback function(AppDelegate.m)
+
+* Confim PUSH Notification dialog 
+
+didFinishLaunchingWithOptions[Sample Code URL for iOS7 & iOS8](http://qiita.com/peromasamune/items/90970e9f9d5c34d21cfd)
+
+* Register to setting
+
+didRegisterUserNotificationSettings
+
+* Register device token to APNS
+
+didRegisterForRemoteNotificationsWithDeviceToken
+
+* Register false to APNS
+
+didFailToRegisterForRemoteNotificationsWithError
+
+* Alert message from APNS
+
+didReceiveRemoteNotification
+
 
 ### PHP SDK
 
 [参考URL](http://docs.aws.amazon.com/zh_cn/sns/latest/dg/mobile-push-api.html)
-

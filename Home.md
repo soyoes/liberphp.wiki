@@ -40,3 +40,4 @@
 * [Push-notification(iOS)](https://github.com/soyoes/liberphp/wiki/Push-notification(iOS))
 
 ## Infra
+* [Infra setting ](https://github.com/soyoes/liberphp/wiki/infra)

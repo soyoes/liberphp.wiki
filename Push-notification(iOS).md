@@ -25,6 +25,7 @@
 * AWS SNS发信用证明书做成（.p12）
 
 [AWS 参考URL](http://docs.aws.amazon.com/zh_cn/sns/latest/dg/mobile-push-apns.html)
+
 1. MAC的Key chain选择第5步下载的Devolopment证书
 2. File-->Export-->*.p12文件做成并输入证书使用密码（备用）
 3. MAC的Key chain选择第5步下载的Production证书

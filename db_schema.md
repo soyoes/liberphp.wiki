@@ -47,27 +47,30 @@ place		= "normal"
 * use char instead of varchar to improve the performance.
   * index on char will improve the query speed to about 20% .
   * to change varchar to char
-  ```sql
-  ALTER TABLE tblname ROW_FORMAT=FIXED;
-  ```
+```sql
+ALTER TABLE tblname ROW_FORMAT=FIXED;
+```
 * use binary/blob/mediumblob to save binary data, such as key,secret,base64
-  ```sql
-  /*these are equivalent.*/
-  CHAR(10) CHARACTER SET binary
-  =BINARY(10)
-  VARCHAR(10) CHARACTER SET binary
-  =VARBINARY(10)
-  TEXT CHARACTER SET binary
-  =BLOB
-  MEDIUMTEXT CHARACTER SET binary
-  =MEDIUMBLOB
-  ```
+```sql
+/*these are equivalent.*/
+CHAR(10) CHARACTER SET binary
+=BINARY(10)
+
+VARCHAR(10) CHARACTER SET binary
+=VARBINARY(10)
+
+TEXT CHARACTER SET binary
+=BLOB
+
+```
+
 * use enum to save data with limited value options.
-  ```ini
-  gender = "enum('male','female')"
-  ``` 
+```ini
+gender = "enum('male','female')"
+``` 
+
 * use analyse function to check exists tables.
-  ```sql
-  SELECT * FROM tblname PROCEDURE ANALYSE();
-  /*this will show recommended data types for your table*/
-  ```
+```sql
+SELECT * FROM tblname PROCEDURE ANALYSE();
+/*this will show recommended data types for your table*/
+```

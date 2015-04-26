@@ -17,7 +17,7 @@ restful = "get,post"
 permission = F
 
 [schema]
-id 	= "BIGINT NOT NULL AUTO_INCREMENT"
+id 	    = "BIGINT NOT NULL AUTO_INCREMENT"
 fb_id		= "BIGINT(16)"
 fb_token	= "BINARY(32)"
 name		= "CHAR(32)"

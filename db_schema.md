@@ -35,7 +35,9 @@ regAt 		= "BIGINT(13)"
 updAt 		= "BIGINT(13)"
 
 [index]
+;create a unique index on facebook id
 fb_id	    = "unique"
+;create a normal index on name
 name	    = "normal"
 birth		= "normal"
 place		= "normal"

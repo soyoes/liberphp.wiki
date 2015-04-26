@@ -25,7 +25,7 @@ fb_token	= "BINARY(32)"
 ;username
 name		= "CHAR(32)"
 ;user's gender, since there are only 2 types, we use enum instead of char()
-gender		= "ENUM('male','female','other')"
+gender		= "ENUM('male','female','mm','ff','other')"
 birth		= "INT(8)"
 place		= "CHAR(64)"
 tags 		= "VARCHAR(128)"

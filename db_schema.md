@@ -19,7 +19,7 @@ permission = F
 [schema]
 id 	        = "BIGINT NOT NULL AUTO_INCREMENT"
 ;facebook id, specify the length of 16
-fb_id		= "BIGINT(16)"
+fb_id		= "BIGINT UNSIGNED"
 ;facebook token, since we don't care about the charset we use binary instead.
 fb_token	= "BINARY(32)"
 ;username

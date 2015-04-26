@@ -22,7 +22,7 @@ id 	        = "BIGINT NOT NULL AUTO_INCREMENT"
 fb_id		= "BIGINT UNSIGNED"
 ;facebook token, since we don't care about the charset we use binary instead.
 fb_token	= "BINARY(32)"
-;username
+;username, we use char instead of varchar since its faster to query
 name		= "CHAR(32)"
 ;user's gender, since there are only 2 types, we use enum instead of char()
 gender		= "ENUM('male','female','mm','ff','other')"

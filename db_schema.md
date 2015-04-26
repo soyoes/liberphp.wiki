@@ -17,10 +17,14 @@ restful = "get,post"
 permission = F
 
 [schema]
-id 	    = "BIGINT NOT NULL AUTO_INCREMENT"
+id 	        = "BIGINT NOT NULL AUTO_INCREMENT"
+;facebook id, specify the length of 16
 fb_id		= "BIGINT(16)"
+;facebook token, since we don't care about the charset we use binary instead.
 fb_token	= "BINARY(32)"
+;username
 name		= "CHAR(32)"
+;user's gender, since there are only 2 types, we use enum instead of char()
 gender		= "ENUM('male','female')"
 birth		= "INT(8)"
 place		= "CHAR(64)"

@@ -41,3 +41,6 @@
 
 ## Infra
 * [Infra setting ](https://github.com/soyoes/liberphp/wiki/infra)
+
+## Other themes
+* [Major Language Performance Comparation](https://github.com/soyoes/liberphp/wiki/lang_performance)

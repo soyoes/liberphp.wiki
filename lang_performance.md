@@ -4,9 +4,9 @@ cpp | 2 | 1.7 / 9 | (strcpy)
 go | 0.5 / 0.3 | 13 / 15 | bytes.Buffer.WriteString , strings.Join cost 80ms+
 java 6 | 7-11 / 6 | 35 / 45 | (with stringBuilder)
 OBJC(iOS Simulator) | 2 | 45 | //NSString stringByAppendingString:TIMEOUT <br> NSMutableString appendFormat:246ms <br> NSMutableArray componentsJoinedByString:129ms <br> NSMutableString appendString:63ms <br> CFMutableStringRef appendString:52ms <br> CFStringRef[]=>CFArrayRef join  appendString:45ms
-nodejs 0.8.22 | 2 / 3 | 95 / 110 | - 
-scala 2.0 | 4.5 | 76 | no java.lang.stringBuilder no response!!! 
 php 5.4 | 36 / 40 | 56 / 66 | with APC
+scala 2.0 | 4.5 | 76 | no java.lang.stringBuilder no response!!! 
+nodejs 0.8.22 | 2 / 3 | 95 / 110 | - 
 lua 5.2.1 | 40 | 225/280 | table.insert/concat
 perl 5.12 | 144 | 288 / 282 | -
 ruby 1.8.7(REWROTE) | 140 | 286 | arr.join

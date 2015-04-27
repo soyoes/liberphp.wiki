@@ -1,3 +1,5 @@
+### Tested @ Jan 2013
+
 Language | int<br>(1..1,000,000) | strcat<br>(1000000 times) | description
 ----|----|----|----|----
 cpp | 2 | 1.7 / 9 | (strcpy)

@@ -4,8 +4,8 @@
 
 # Multiple tables
 
-Given that you have 2 tables blogs, comments<br>
-each blog could has multiple comments.<br>
+Given that you have 2 tables posts, comments<br>
+each post could has multiple comments.<br>
 then u can design your schema like this way.<br>
 
 ### 1) in your ini file
@@ -36,7 +36,7 @@ text		= "char(255)"
 ### 2) in your controller or auto-RESTful call
 * use in your controller
 ```PHP
-$table = "blogs";
+$table = "posts";
 //Example 1 : to find all columns of comments
 db_find($table, [
     'fields' => 'id,text,comments'
@@ -50,7 +50,7 @@ db_find($table, [
 //Example 3 : to find comments with additional conditions
 db_find($table, [
     'fields' => 'id,text,comments{id,text}',
-    'id' => 123, //this is blog id
+    'id' => 123, //this is post id
     'comments.text@?' => 'Good%', //this is query condition for comments.
 ]);
 

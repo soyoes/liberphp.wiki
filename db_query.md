@@ -18,7 +18,7 @@ name = posts
 id 			= "BIGINT NOT NULL AUTO_INCREMENT"
 text		= "char(255)"
 [connect]
-comments 	= "id=comments.pid" ; 
+comments 	= "id=comments.pid" ; posts.id is linked to comments.pid
 ```
 
 * comments.ini

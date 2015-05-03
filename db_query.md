@@ -4,9 +4,9 @@
 
 # Multiple tables
 
-Given that you have 2 tables blogs, comments
-each blog could has multiple comments.
-then u can design your schema like this way.
+Given that you have 2 tables blogs, comments<br>
+each blog could has multiple comments.<br>
+then u can design your schema like this way.<br>
 
 ### 1) in your ini file
 * posts.ini
@@ -28,7 +28,7 @@ name = comments
 ...
 [schema]
 id 			= "BIGINT NOT NULL AUTO_INCREMENT"
-pid 			= "BIGINT"
+pid 		= "BIGINT"
 text		= "char(255)"
 ...
 ```

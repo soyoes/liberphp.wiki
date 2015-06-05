@@ -17,6 +17,9 @@
 * [Using Cache](https://github.com/soyoes/liberphp/wiki/cache)
 * [Auto RESTful](https://github.com/soyoes/liberphp/wiki/auto_restful)
 
+## View
+* [View Template](https://github.com/soyoes/liberphp/wiki/view_template)
+
 ## Test
 * [Auto Unit Test](https://github.com/soyoes/liberphp/wiki/auto_test)
 

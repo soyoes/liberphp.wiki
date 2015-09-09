@@ -47,3 +47,4 @@
 
 ## Other themes
 * [Major Language Performance Comparation](https://github.com/soyoes/liberphp/wiki/lang_performance)
+* [MySQL Memcache Performace Comparation](https://github.com/soyoes/liberphp/wiki/mysql_memcache_performance)

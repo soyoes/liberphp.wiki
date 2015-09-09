@@ -7,7 +7,7 @@ DB | INSERT(10000 times) | SELECT(10000 times)
 InnoDB | 0m1.296s | 0m0.567s
 MyIsam | 0m0.201s | 0m0.545s
 Memory | 0m0.094s | 0m0.507s
-Memcache | 0m0.707s | 0m0.490s
+Memcache | 0m0.707s | 0m0.691s
 
 
 ## Test environment

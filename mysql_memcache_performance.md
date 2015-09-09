@@ -1,6 +1,13 @@
-## Diffrent engine in MySQL
+## Diffrent engine in MySQL & Memcached performance
 
-`sql
+### INSERT & SELECT Result
+
+
+
+
+## Test environment
+### TEST TABLE
+```sql
 -- MySQL dump 10.13  Distrib 5.6.22, for osx10.10 (x86_64)
 --
 -- Host: localhost    Database: kvs
@@ -71,4 +78,109 @@ CREATE TABLE `kvs_myisam` (
 
 -- Dump completed on 2015-09-09 11:29:06
 
-`
+```
+
+
+### Test scripts
+
+#### INSERT
+**kvs_innodb.sql**
+```sql
+DELIMITER $$
+drop procedure if exists dummyData1 $$
+CREATE PROCEDURE dummyData1()
+      BEGIN
+declare i integer;
+set i=0;
+while i <10000 do
+begin
+	insert kvs_innodb(`value`) value(uuid());
+	SET i=i+1;
+end;
+end while;
+
+    END$$
+
+DELIMITER ;
+
+call dummyData1();
+```
+
+**kvs_myisam.sql**
+```sql
+DELIMITER $$
+drop procedure if exists dummyData2 $$
+CREATE PROCEDURE dummyData2()
+      BEGIN
+declare i integer;
+set i=0;
+while i <10000 do
+begin
+	insert kvs_myisam(`value`) value(uuid());
+	SET i=i+1;
+end;
+end while;
+
+    END$$
+
+DELIMITER ;
+
+call dummyData2();
+```
+
+**kvs_memory.sql**
+```
+DELIMITER $$
+drop procedure if exists dummyData3 $$
+CREATE PROCEDURE dummyData3()
+      BEGIN
+declare i integer;
+set i=0;
+while i <10000 do
+begin
+	insert kvs_mem(`value`) value(uuid());
+	SET i=i+1;
+end;
+end while;
+
+    END$$
+
+DELIMITER ;
+
+call dummyData3();
+```
+
+**kvs_memcached_set.php**
+```php
+<?php
+    $mem  = new Memcached();
+
+    $mem->addServer('127.0.0.1',11211);
+
+    for ($i = 1; $i <= 10000; $i++) {
+        $mem->set("$i",uniqid(),3600);
+    }
+?>
+```
+
+#### SELECT
+
+```Bash
+InnoDB
+$ time ((for i in $(seq 1 10000); do echo "select * from kvs_innodb where \`key\`= 123; "; done) | mysql -u kvs -pkvs kvs > /dev/null )
+MyIsam
+$ time ((for i in $(seq 1 10000); do echo "select * from kvs_myisam where \`key\`= 123; "; done) | mysql -u kvs -pkvs kvs > /dev/null )
+Memory
+$ time ((for i in $(seq 1 10000); do echo "select * from kvs_mem where \`key\`= 123; "; done) | mysql -u kvs -pkvs kvs > /dev/null )
+```
+
+**kvs_memcached_get.php**
+```php
+<?php
+    $mem  = new Memcached();
+    $mem->addServer('127.0.0.1',11211);
+    for ($i = 1; $i <= 10000; $i++) {
+    	$mem->get("123");
+    }
+?>
+```

@@ -13,7 +13,7 @@
 ## Modeling
 * [DB Schemas](https://github.com/soyoes/liberphp/wiki/db_schema)
 * [DB Query](https://github.com/soyoes/liberphp/wiki/db_query)
-* [Multiple DB](https://github.com/soyoes/liberphp/wiki/db_multi)
+* [Multiple DB](https://github.com/soyoes/liberphp/wiki/multi-db)
 * [Using Cache](https://github.com/soyoes/liberphp/wiki/cache)
 * [Auto RESTful](https://github.com/soyoes/liberphp/wiki/auto_restful)
 

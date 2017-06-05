@@ -19,8 +19,8 @@ brew install php71  --with-debug --with-homebrew-curl --with-homebrew-libxml2 --
 
 
 brew install php71-igbinary --build-from-source
-brew reinstall php71-apcu php71-apcu-bc --build-from-source
 brew install php71-intl --build-from-source
 brew install php71-opcache --build-from-source
+brew reinstall php71-apcu php71-apcu-bc --build-from-source
 brew install php71-memcached php71-pdo-dblib --build-from-source
 brew install php71-uuid php71-yaml php71-mecab php71-v8js php71-event  --build-from-source

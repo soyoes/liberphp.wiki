@@ -19,6 +19,7 @@ cd php54
 
 #yum install libc-client
 #yum install libicu
+#yum install gcc libevent  #php-event only
 
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-5.4.45-1.ius.centos6.x86_64.rpm
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-bcmath-5.4.45-1.ius.centos6.x86_64.rpm

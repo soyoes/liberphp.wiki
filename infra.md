@@ -9,18 +9,37 @@ max_allowed_packet = 512M
 
 
 
-## Settings of PHP71 macos
+## Settings of PHP54 linux
 ```
-	
-brew update && brew tap homebrew/php
-brew options php71
 
-brew install php71  --with-debug --with-homebrew-curl --with-homebrew-libxml2 --with-homebrew-libxslt --with-httpd22 --with-pear --with-phpdbg --build-from-source
+#!/bin/sh
+cd /tmp/
+mkdir php54
+cd php54
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-bcmath-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-cli-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-common-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-devel-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-fpm-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-gd-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-imap-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-intl-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-mbstring-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-mcrypt-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-mysqlnd-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pdo-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pear-1.9.5-2.ius.centos6.noarch.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pecl-apc-3.1.13-2.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pecl-geoip-1.0.8-3.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pecl-memcached-2.2.0-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pecl-redis-2.2.7-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pecl-xdebug-2.3.3-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pgsql-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-process-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-xml-5.4.45-1.ius.centos6.x86_64.rpm
+wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-xmlrpc-5.4.45-1.ius.centos6.x86_64.rpm    
+rpm -Uvh *.rpm
 
 
-brew install php71-igbinary --build-from-source
-brew install php71-intl --build-from-source
-brew install php71-opcache --build-from-source
-brew reinstall php71-apcu php71-apcu-bc --build-from-source
-brew install php71-memcached php71-pdo-dblib --build-from-source
-brew install php71-uuid php71-yaml php71-mecab php71-v8js php71-event  --build-from-source
+```

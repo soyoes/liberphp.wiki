@@ -16,6 +16,10 @@ max_allowed_packet = 512M
 cd /tmp/
 mkdir php54
 cd php54
+
+#yum install libc-client
+#yum install libicu
+
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-5.4.45-1.ius.centos6.x86_64.rpm
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-bcmath-5.4.45-1.ius.centos6.x86_64.rpm
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-cli-5.4.45-1.ius.centos6.x86_64.rpm
@@ -35,7 +39,7 @@ wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pecl-geoip-1
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pecl-memcached-2.2.0-1.ius.centos6.x86_64.rpm
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pecl-redis-2.2.7-1.ius.centos6.x86_64.rpm
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pecl-xdebug-2.3.3-1.ius.centos6.x86_64.rpm
-wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pgsql-5.4.45-1.ius.centos6.x86_64.rpm
+#wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-pgsql-5.4.45-1.ius.centos6.x86_64.rpm
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-process-5.4.45-1.ius.centos6.x86_64.rpm
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-xml-5.4.45-1.ius.centos6.x86_64.rpm
 wget http://mirror.team-cymru.org/ius/archive/CentOS/6/x86_64/php54-xmlrpc-5.4.45-1.ius.centos6.x86_64.rpm    

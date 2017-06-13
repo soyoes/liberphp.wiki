@@ -7,7 +7,8 @@
 [mysqld]
 max_allowed_packet = 512M
 
-
+## MacOS with 56
+https://php-osx.liip.ch/
 
 ## Settings of PHP54 linux
 ```
